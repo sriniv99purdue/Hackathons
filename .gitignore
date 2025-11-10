@@ -1,8 +1,6 @@
-# DemoBuddy .gitignore
-
 # Environment variables
 .env
-.env.local
+*.env
 
 # Python
 __pycache__/
@@ -22,12 +20,9 @@ parts/
 sdist/
 var/
 wheels/
-pip-wheel-metadata/
-share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-MANIFEST
 
 # Virtual environments
 venv/
@@ -35,39 +30,26 @@ ENV/
 env/
 .venv
 
-# IDEs
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
+
+# OS
 .DS_Store
+Thumbs.db
 
-# Streamlit
-.streamlit/
-
-# Generated outputs
+# Generated files
 demo_slide.png
 demo_narration.mp3
-demo_summary.json
 *.mp3
 *.mp4
-*.png
-slides/
-audio/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# pytest
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Model cache
-.cache/
-models/
+*.avi
 
 # Logs
 *.log
-logs/
+
+# Streamlit
+.streamlit/
